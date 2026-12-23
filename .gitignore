@@ -1,5 +1,14 @@
+# Maven build output
+target/
+
+# Java build output
 bin/
+*.class
+
+# Eclipse configuration
 .classpath
 .project
 .settings/
-*.log
+
+# Local configuration
+.env

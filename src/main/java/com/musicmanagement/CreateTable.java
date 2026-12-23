@@ -1,10 +1,10 @@
-package project;
+package com.musicmanagement;
 
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-public class CreatingTable 
+public class CreateTable 
 {
 	public static void main(String[] args) 
 	{

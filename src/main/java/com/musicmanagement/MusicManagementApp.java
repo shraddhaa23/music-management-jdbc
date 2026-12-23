@@ -1,4 +1,4 @@
-package project;
+package com.musicmanagement;
 
 import java.sql.Connection;
 import java.sql.Date;
