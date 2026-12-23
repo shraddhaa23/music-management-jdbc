@@ -10,12 +10,12 @@ public class CreatingDatabase
 	{	
 		String query = "CREATE DATABASE IF NOT EXISTS music_app";
 
-		try 
+
+		try (Connection connection = DatabaseConnection.getServerConnection();
+            Statement statement = connection.createStatement()) 
 		{
-			Connection connection = DatabaseConnection.getConnection();
-			Statement statement = connection.createStatement();
-			int rowCount = statement.executeUpdate(query);
-			System.out.println(rowCount==1? "Database is created successfully" : "Database is not created");
+			statement.executeUpdate(query);
+            System.out.println("Database is ready successfully.");
 		} 
 		
 		catch (SQLException e) 
