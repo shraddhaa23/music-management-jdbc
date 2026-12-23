@@ -6,7 +6,6 @@ import java.sql.Statement;
 
 public class CreatingTable 
 {
-
 	public static void main(String[] args) 
 	{
 		String query = """

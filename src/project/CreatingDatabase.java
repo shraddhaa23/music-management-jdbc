@@ -10,7 +10,6 @@ public class CreatingDatabase
 	{	
 		String query = "CREATE DATABASE IF NOT EXISTS music_app";
 
-
 		try (Connection connection = DatabaseConnection.getServerConnection();
             Statement statement = connection.createStatement()) 
 		{
