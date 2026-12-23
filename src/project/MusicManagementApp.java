@@ -10,7 +10,7 @@ import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
 import java.util.Scanner;
 
-public class CRUD_Operations 
+public class MusicManagementApp 
 {
     // READ: View all songs
     private static void viewAllSongs() 
